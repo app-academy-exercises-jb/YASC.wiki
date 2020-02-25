@@ -1,6 +1,3 @@
-Sample set of state
--------------------
-
 ```typescript
 {
   entities: {
