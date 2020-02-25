@@ -1,3 +1,5 @@
+YASC aims to be a lightweight, team-oriented messaging solution with strong guarantees around message integrity and availability. The following features represent the bare minimum in terms of what is required to make this project a reality. After this, close attention must be paid to matters of data privacy, among other things.
+
 ## <u>MVP Feature Set</u>:
 
 0. Hosting on Heroku (3/2/20 -- ~4hrs)
