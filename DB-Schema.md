@@ -7,7 +7,6 @@
 `display name` | string | not null
 `email` | string | not null, unique (indexed)
 `auth_token` | string | not null
-`session_token` | string | not null, unique (indexed)
 `avatar_url` | string |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
