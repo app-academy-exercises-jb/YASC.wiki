@@ -2,11 +2,11 @@ YASC aims to be a lightweight, team-oriented messaging solution with strong guar
 
 ## <u>MVP Feature Set</u>:
 
-1. Hosting on Heroku (3/2/20 -- ~4hrs)
+1. Hosting on Heroku (3/2/20 -- ~4hrs) __DONE 3/1__
 
 2. Authentication Functionality (3/3/20 -- ~16hrs)
-	- Registration
-	- Multiple login
+	- Registration  __DONE 3/1__
+	- Multiple login  __DONE 3/1__
 	- Demo login
 	- __BONUS:__ Implement Auth0 login/registration functionality
   
