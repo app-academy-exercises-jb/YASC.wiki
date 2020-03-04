@@ -7,8 +7,8 @@ YASC aims to be a lightweight, team-oriented messaging solution with strong guar
 2. Authentication Functionality (3/3/20 -- ~16hrs)
 	- Registration  __DONE 3/1__
 	- Multiple login  __DONE 3/1__
-	- Demo login
-	- Front page styling
+	- Demo login  __DONE 3/4__
+	- Front page styling  __DONE 3/4__
 	- __BONUS:__ Implement Auth0 login/registration functionality
   
 3. Workspace Functionality (3/7/20 -- ~16hrs)
